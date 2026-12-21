@@ -74,7 +74,8 @@ static app. Set `PORT` for the host.
 
 ## Tests and evaluation
 
-- `npm test` — guardrail, closed-restaurant, confirmation replay and injection-sanitisation tests.
+- `npm test` — guardrail, closed-restaurant, confirmation replay and injection-sanitisation tests
+  (`tsx --test src/scripts/*.test.ts`).
 - `npm run mcp:smoke` — real MCP SDK client against a running API: tool listing, structured
   outputs, rejection of a fake confirmation id. Also usable with MCP Inspector:
   `npx @modelcontextprotocol/inspector http://localhost:3000/mcp` with bearer token.

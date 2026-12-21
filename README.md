@@ -125,7 +125,7 @@ Last run (deterministic local planner, no LLM API key required):
 | Task success | 40/40 (100%) |
 | Constraint violations | 0 |
 | Average tool calls / intent | 5.42 |
-| Average latency / intent | ~16 ms |
+| Average latency / intent | ~10-16 ms |
 | Estimated cost | $0.0160 total (reporting convention: $0.0004 per turn) |
 
 The planner is intentionally deterministic so evaluation is reproducible and offline; tool
