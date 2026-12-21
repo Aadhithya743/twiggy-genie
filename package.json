@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "concurrently -k -n api,web \"npm:dev:api\" \"npm:dev:web\"",
     "dev:api": "tsx watch src/server/index.ts",
-    "dev:web": "vite --host 0.0.0.0",
+    "dev:web": "vite",
     "build": "tsc -p tsconfig.json && vite build",
     "start": "node dist/server/index.js",
     "eval": "tsx src/scripts/eval.ts",
