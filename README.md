@@ -13,7 +13,7 @@ npm run dev              # API on :3000, Genie web app on :5173
 npm run build && npm start
 ```
 
-Open http://localhost:5173 (or http://localhost:3000 after a production build). Genie signs
+Open `http://127.0.0.1:5173/` (or `http://localhost:5173/` if your browser resolves localhost to IPv4). Genie signs
 you in as a demo veg user with a peanut allergy; use the chat to order, edit and confirm.
 
 ## Test token for automated tests
